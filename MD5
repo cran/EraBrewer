@@ -1,0 +1,16 @@
+d6c8b21c8d7fb86e93d7555db719bf0b *DESCRIPTION
+2e43c887bc62dc6f978c3e962b911b8d *NAMESPACE
+34b87c00be4f345c0421acc78518968b *NEWS.md
+3c1ec73182f1d1ac9c9d9bfa6a390fde *R/PaletteCode.R
+6833a5afb50c6c696eeae51c1585c6e5 *README.md
+3435d70477c3c88c1b3d47d6f8f35b86 *build/vignette.rds
+77d15119c8c1256193594797e34b0ef1 *inst/doc/EraBrewer.R
+fa6faddeff2438151df9f2d94f63aa8e *inst/doc/EraBrewer.Rmd
+cea780d9ecfb4f48fbeecbcef0b40b5b *inst/doc/EraBrewer.html
+61256e844a5f0ce8bc6a9d6b9249eb88 *man/EraPalettes.Rd
+f2b1e73fc9ce435bf6edbf6c649a1721 *man/era.brewer.Rd
+beb351b106b1ccfe2b1cef8b3c1e2a4b *man/figures/logo.svg
+cae1bee053d2c5e298f319a3ec883245 *man/figures/logo_white_bg.svg
+37e45faea20b6c9f89978687290f113e *man/print.palette.Rd
+fa6faddeff2438151df9f2d94f63aa8e *vignettes/EraBrewer.Rmd
+e8f0c6321362cbd09b5a6d2658814e0f *vignettes/color_span.lua
